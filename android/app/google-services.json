@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "133302741999",
+    "project_id": "protonet-t-1b661",
+    "storage_bucket": "protonet-t-1b661.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:133302741999:android:5314dba959bef5e86da41a",
+        "android_client_info": {
+          "package_name": "com.example.protonet_t"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZ2XBmKj6kWraD_ydPOtIN8LIJFuXQZHg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
